@@ -1,0 +1,42 @@
+.fs-50{
+  font-size: 50px;
+}
+.center1{
+  padding-block: 20px;
+  border-bottom: 2px dotted black;
+  border-top: 2px dotted black;
+}
+h1{
+  font-family :"Pacifico", cursive;
+  font-weight: 500;
+  position: relative;
+}
+.head h1::before{
+  content: '';
+  height: 18px;
+  background-color: #fec260;
+  position: absolute;
+  width: 95%;
+  left: 3%;
+  bottom: 3px;
+  z-index: -1;
+  transition: all 0.3s;
+}
+.head h1:hover::before{
+  height: 35px;
+}
+.center1 h2{
+  background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.form-control:focus {
+    color: var(--bs-body-color);
+    background-color: var(--bs-body-bg);
+    border-color: #fec16058;
+    outline: 0;
+    box-shadow: 0 0 0 .20rem  #fec1605d;
+}
+.t{
+  border-bottom: 1px solid rgba(0, 0, 0, 0.119);
+}
